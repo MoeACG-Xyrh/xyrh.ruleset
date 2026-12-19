@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-19T15:41:19.869Z
-# Size: 151976
+# Last Updated: 2026-12-19T16:09:41.301Z
+# Size: 151991
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -18,7 +18,7 @@
 #   - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 #   - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 #
-# $content-hash-v1$:xe-TxlKvJE4_dzANx1WJZJNkN9JIPsnIF3CG3aSoxlE$
+# $content-hash-v1$:ry9SnktOQR9D7WwlE4agjbs9BllEUcnU1ezU_asSDek$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,data"
@@ -19898,6 +19898,7 @@ payload:
   - "DOMAIN-SUFFIX,rubwonders.com"
   - "DOMAIN-SUFFIX,rucksack85.top"
   - "DOMAIN-SUFFIX,ruddy-pass.com"
+  - "DOMAIN-SUFFIX,rude-movie.com"
   - "DOMAIN-SUFFIX,rugalnylon.com"
   - "DOMAIN-SUFFIX,rum.battle.net"
   - "DOMAIN-SUFFIX,rum.uptime.com"
@@ -26536,6 +26537,7 @@ payload:
   - "DOMAIN-SUFFIX,mussedcraal.com"
   - "DOMAIN-SUFFIX,mutedpoetry.com"
   - "DOMAIN-SUFFIX,mutemailbox.com"
+  - "DOMAIN-SUFFIX,mutinycross.com"
   - "DOMAIN-SUFFIX,muxaxclatoqb.in"
   - "DOMAIN-SUFFIX,mwanawadmxic.in"
   - "DOMAIN-SUFFIX,mx-a.rottne.com"
@@ -30863,6 +30865,7 @@ payload:
   - "DOMAIN-SUFFIX,ajo.cnxbikes.com"
   - "DOMAIN-SUFFIX,ajtps.axiapr.com"
   - "DOMAIN-SUFFIX,akalasestine.com"
+  - "DOMAIN-SUFFIX,akercyprid.click"
   - "DOMAIN-SUFFIX,akq.akquinet.com"
   - "DOMAIN-SUFFIX,al.babyrenta.com"
   - "DOMAIN-SUFFIX,al.fafa-shop.com"
@@ -32819,6 +32822,7 @@ payload:
   - "DOMAIN-SUFFIX,fermvn.magmac.pl"
   - "DOMAIN-SUFFIX,fernflavius.cyou"
   - "DOMAIN-SUFFIX,ferret.jesper.hk"
+  - "DOMAIN-SUFFIX,ferriestaxon.com"
   - "DOMAIN-SUFFIX,ferthhagboat.com"
   - "DOMAIN-SUFFIX,festiveglove.pro"
   - "DOMAIN-SUFFIX,festivehorse.com"
@@ -51024,6 +51028,7 @@ payload:
   - "DOMAIN-SUFFIX,b.sprucehealth.com"
   - "DOMAIN-SUFFIX,b347.pottsmerc.com"
   - "DOMAIN-SUFFIX,b7zyb7coycfouw.cfd"
+  - "DOMAIN-SUFFIX,babboolalmond.cyou"
   - "DOMAIN-SUFFIX,baboon.vacanti.com"
   - "DOMAIN-SUFFIX,bacchiccupule.qpon"
   - "DOMAIN-SUFFIX,backagereetle.rest"
@@ -51703,6 +51708,7 @@ payload:
   - "DOMAIN-SUFFIX,colors.chamoji.com"
   - "DOMAIN-SUFFIX,colossalanswer.com"
   - "DOMAIN-SUFFIX,colossalclouds.com"
+  - "DOMAIN-SUFFIX,combatschunked.com"
   - "DOMAIN-SUFFIX,comfortclick.co.uk"
   - "DOMAIN-SUFFIX,comm.mallesons.com"
   - "DOMAIN-SUFFIX,commissionkings.ag"
@@ -52672,6 +52678,7 @@ payload:
   - "DOMAIN-SUFFIX,emptyshoonabd.cyou"
   - "DOMAIN-SUFFIX,emrdnt.sumaity.com"
   - "DOMAIN-SUFFIX,emu.blitzpower.com"
+  - "DOMAIN-SUFFIX,emzeljivarsmi.site"
   - "DOMAIN-SUFFIX,en.elowriderst.com"
   - "DOMAIN-SUFFIX,encreelhoagie.rest"
   - "DOMAIN-SUFFIX,endljp.168chasa.bg"
@@ -54499,6 +54506,7 @@ payload:
   - "DOMAIN-SUFFIX,jidlu.kiarasky.com"
   - "DOMAIN-SUFFIX,jigsawnportly.rest"
   - "DOMAIN-SUFFIX,jimplychromo.click"
+  - "DOMAIN-SUFFIX,jiornrpgdfslo.site"
   - "DOMAIN-SUFFIX,jjkjn.luumlife.com"
   - "DOMAIN-SUFFIX,jjkrv.bomgaars.com"
   - "DOMAIN-SUFFIX,jjm.jjmodas.com.br"
@@ -57238,6 +57246,7 @@ payload:
   - "DOMAIN-SUFFIX,rtrk.bella-balu.de"
   - "DOMAIN-SUFFIX,rtrk.heimatweg.com"
   - "DOMAIN-SUFFIX,rts.5d-institut.de"
+  - "DOMAIN-SUFFIX,rtsqkfjvdpmsx.site"
   - "DOMAIN-SUFFIX,rubymoonwinery.com"
   - "DOMAIN-SUFFIX,rubyswinehouse.com"
   - "DOMAIN-SUFFIX,rugosaaidman.click"
@@ -71079,6 +71088,7 @@ payload:
   - "DOMAIN-SUFFIX,tdf1.easyvoyage.com"
   - "DOMAIN-SUFFIX,tds.vss-security.nl"
   - "DOMAIN-SUFFIX,te.frankoniamoda.ch"
+  - "DOMAIN-SUFFIX,teaboyrunneljoy.cfd"
   - "DOMAIN-SUFFIX,tealium.cbsnews.com"
   - "DOMAIN-SUFFIX,tealm-c.crocs.co.jp"
   - "DOMAIN-SUFFIX,tealm-c.crocs.co.kr"
@@ -72251,6 +72261,7 @@ payload:
   - "DOMAIN-SUFFIX,ww2.ads-on-line.com"
   - "DOMAIN-SUFFIX,wwbsll.nissen.co.jp"
   - "DOMAIN-SUFFIX,wwlicbnnjxhao.space"
+  - "DOMAIN-SUFFIX,wwmhteyjlmzun.space"
   - "DOMAIN-SUFFIX,wwokkf.laredoute.ru"
   - "DOMAIN-SUFFIX,wwpvpbktgoets.space"
   - "DOMAIN-SUFFIX,www-adobe.384.co.jp"
@@ -74183,6 +74194,7 @@ payload:
   - "DOMAIN-SUFFIX,cx.lumondecor.com.br"
   - "DOMAIN-SUFFIX,cxcwhu.wantedind.com"
   - "DOMAIN-SUFFIX,cxdxgb.campanile.com"
+  - "DOMAIN-SUFFIX,cxetkdherlgqu.online"
   - "DOMAIN-SUFFIX,cxfcp.weatherman.com"
   - "DOMAIN-SUFFIX,cxlog.shinhansec.com"
   - "DOMAIN-SUFFIX,cxmcgbaqjggai.online"
@@ -75032,6 +75044,7 @@ payload:
   - "DOMAIN-SUFFIX,extrasmall-title.pro"
   - "DOMAIN-SUFFIX,exwvpm.misumi-ec.com"
   - "DOMAIN-SUFFIX,eymqcj.lineonline.it"
+  - "DOMAIN-SUFFIX,ezdwvjgkviyuj.online"
   - "DOMAIN-SUFFIX,ezwqflpxgxktk.online"
   - "DOMAIN-SUFFIX,ezzpxq.doctorshop.it"
   - "DOMAIN-SUFFIX,f.kv4tzec84ouiv6.cfd"
@@ -75341,6 +75354,7 @@ payload:
   - "DOMAIN-SUFFIX,getstape.elliptic.co"
   - "DOMAIN-SUFFIX,gewyatwnspcoe.online"
   - "DOMAIN-SUFFIX,gf.glowingfables.com"
+  - "DOMAIN-SUFFIX,gfczlurctceki.online"
   - "DOMAIN-SUFFIX,gfieca.jemappelle.nl"
   - "DOMAIN-SUFFIX,ggbond.peaksite.tech"
   - "DOMAIN-SUFFIX,ggl.joliejupette.com"
@@ -78802,6 +78816,7 @@ payload:
   - "DOMAIN-SUFFIX,pulse.wodeton.com.au"
   - "DOMAIN-SUFFIX,pulsedtilsloasa.cyou"
   - "DOMAIN-SUFFIX,pumlmb.netcologne.de"
+  - "DOMAIN-SUFFIX,pumslbbuatqig.online"
   - "DOMAIN-SUFFIX,punchpantherwhip.com"
   - "DOMAIN-SUFFIX,purpose.fressnapf.at"
   - "DOMAIN-SUFFIX,purpose.fressnapf.ch"

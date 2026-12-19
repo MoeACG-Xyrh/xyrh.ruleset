@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Extra
-# Last Updated: 2026-12-19T15:12:27.817Z
-# Size: 364864
+# Last Updated: 2026-12-19T16:09:41.449Z
+# Size: 364872
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -33,7 +33,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:9FRit5SHiB50rUD3ISEXQwbf7ibczlJ_wXPv17u7FJM$
+# $content-hash-v1$:5PPxH-zLTajyUc1GTBB4neFJ50KggZ4G7YlJGALmsNQ$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,4.fo"
@@ -136003,7 +136003,6 @@ payload:
   - "DOMAIN-SUFFIX,akd-whatsapp.com"
   - "DOMAIN-SUFFIX,ake-whatsapp.com"
   - "DOMAIN-SUFFIX,akeplpro.digital"
-  - "DOMAIN-SUFFIX,akercyprid.click"
   - "DOMAIN-SUFFIX,akf-whatsapp.com"
   - "DOMAIN-SUFFIX,akhanenerji.shop"
   - "DOMAIN-SUFFIX,akhanmakarna.com"
@@ -189476,7 +189475,6 @@ payload:
   - "DOMAIN-SUFFIX,b2bintegration.net"
   - "DOMAIN-SUFFIX,b3326b1b.pinme.dev"
   - "DOMAIN-SUFFIX,b3f57889.pinme.dev"
-  - "DOMAIN-SUFFIX,babboolalmond.cyou"
   - "DOMAIN-SUFFIX,babekaycausing.com"
   - "DOMAIN-SUFFIX,babelegcompany.com"
   - "DOMAIN-SUFFIX,babies-bottles.com"
@@ -190918,6 +190916,7 @@ payload:
   - "DOMAIN-SUFFIX,buzukiabateful.com"
   - "DOMAIN-SUFFIX,buzukicharley.qpon"
   - "DOMAIN-SUFFIX,buzzadexchange.com"
+  - "DOMAIN-SUFFIX,bvcaxuigafgtu.site"
   - "DOMAIN-SUFFIX,bvcxsheyhilef.site"
   - "DOMAIN-SUFFIX,bvfqhnyofanbfk.com"
   - "DOMAIN-SUFFIX,bvhaxafqzblht.site"
@@ -198725,7 +198724,6 @@ payload:
   - "DOMAIN-SUFFIX,jinefnujxxqt.space"
   - "DOMAIN-SUFFIX,jinniespottagy.com"
   - "DOMAIN-SUFFIX,jinshanduba.org.cn"
-  - "DOMAIN-SUFFIX,jiornrpgdfslo.site"
   - "DOMAIN-SUFFIX,jipfudcorqfgnf.com"
   - "DOMAIN-SUFFIX,jirqrmfxaeoyr.site"
   - "DOMAIN-SUFFIX,jisgwdtbqciof.site"
@@ -202433,6 +202431,7 @@ payload:
   - "DOMAIN-SUFFIX,nvbcflmagmilwl.com"
   - "DOMAIN-SUFFIX,nvcfjrnnmtqq.space"
   - "DOMAIN-SUFFIX,nvcgkwrsehjait.com"
+  - "DOMAIN-SUFFIX,nvcirwanbsrjx.site"
   - "DOMAIN-SUFFIX,nvekimjufdbfx.site"
   - "DOMAIN-SUFFIX,nvfjewnvfqyx.space"
   - "DOMAIN-SUFFIX,nviifyqkqwtuu.site"
@@ -212829,6 +212828,7 @@ payload:
   - "DOMAIN-SUFFIX,yoaikahwemxlfd.net"
   - "DOMAIN-SUFFIX,yoakvfsevimfo.site"
   - "DOMAIN-SUFFIX,yobokprnqwhds.site"
+  - "DOMAIN-SUFFIX,yocljobbkffhf.site"
   - "DOMAIN-SUFFIX,yocrjyrijbkk.space"
   - "DOMAIN-SUFFIX,yoebympnetbjx.site"
   - "DOMAIN-SUFFIX,yofdrnkskrncy.site"
@@ -215225,6 +215225,7 @@ payload:
   - "DOMAIN-SUFFIX,b1830569f1.nxcli.io"
   - "DOMAIN-SUFFIX,b1fe8a95ae27823.com"
   - "DOMAIN-SUFFIX,b26pmm66c91hbjr.cfd"
+  - "DOMAIN-SUFFIX,b2mfnihikmoz55.rest"
   - "DOMAIN-SUFFIX,b8630fd60d.nxcli.io"
   - "DOMAIN-SUFFIX,b8d981ad2a.nxcli.io"
   - "DOMAIN-SUFFIX,b8ied0w2cyk4h8f.top"
@@ -225615,6 +225616,7 @@ payload:
   - "DOMAIN-SUFFIX,oysterscoldtiny.com"
   - "DOMAIN-SUFFIX,oyswfrgkhzeuh.space"
   - "DOMAIN-SUFFIX,oytbhgkolkhdo.space"
+  - "DOMAIN-SUFFIX,oywhfvheimmdj.space"
   - "DOMAIN-SUFFIX,oyxfysqkddwyh.space"
   - "DOMAIN-SUFFIX,oz.valueclick.ne.jp"
   - "DOMAIN-SUFFIX,ozarixtrade5pro.com"
@@ -229812,7 +229814,6 @@ payload:
   - "DOMAIN-SUFFIX,tdtxpoygwtie.online"
   - "DOMAIN-SUFFIX,tdxptsbkvyho.online"
   - "DOMAIN-SUFFIX,tdyzwepdnaqvv.space"
-  - "DOMAIN-SUFFIX,teaboyrunneljoy.cfd"
   - "DOMAIN-SUFFIX,teacherbasetrip.com"
   - "DOMAIN-SUFFIX,teachhindiworld.com"
   - "DOMAIN-SUFFIX,teams.meetng.online"
@@ -230633,6 +230634,7 @@ payload:
   - "DOMAIN-SUFFIX,tvexnrsvytbeq.space"
   - "DOMAIN-SUFFIX,tvgpueilyophl.space"
   - "DOMAIN-SUFFIX,tvkygzrsdfycp.space"
+  - "DOMAIN-SUFFIX,tvnaomrbpjdyl.space"
   - "DOMAIN-SUFFIX,tvnjbpgmvifca.space"
   - "DOMAIN-SUFFIX,tvpkphjrmfmxb6y.com"
   - "DOMAIN-SUFFIX,tvqamnmdgqaes.space"
@@ -237717,6 +237719,7 @@ payload:
   - "DOMAIN-SUFFIX,dlmtmxsrkfxjh.online"
   - "DOMAIN-SUFFIX,dlqetfcxdfzxr.online"
   - "DOMAIN-SUFFIX,dlvtovzizpsie.online"
+  - "DOMAIN-SUFFIX,dlzlyoxcasiey.online"
   - "DOMAIN-SUFFIX,dlzxazsvocjfy.online"
   - "DOMAIN-SUFFIX,dmcjoxqnmmgo.website"
   - "DOMAIN-SUFFIX,dmctdfwldpwou.online"
@@ -238674,7 +238677,6 @@ payload:
   - "DOMAIN-SUFFIX,eyydspphxrnahnac.com"
   - "DOMAIN-SUFFIX,eyyhsmsvymolw.online"
   - "DOMAIN-SUFFIX,ezacbjalzjvrb.online"
-  - "DOMAIN-SUFFIX,ezdwvjgkviyuj.online"
   - "DOMAIN-SUFFIX,ezebra-cosmetic.shop"
   - "DOMAIN-SUFFIX,ezebra.dealvella.top"
   - "DOMAIN-SUFFIX,ezebrashop-sale.shop"
@@ -246013,6 +246015,7 @@ payload:
   - "DOMAIN-SUFFIX,profitoptions100.com"
   - "DOMAIN-SUFFIX,profitoptions111.com"
   - "DOMAIN-SUFFIX,profittrader-ai.shop"
+  - "DOMAIN-SUFFIX,profnaivelyepulo.cfd"
   - "DOMAIN-SUFFIX,profoundbegrudge.com"
   - "DOMAIN-SUFFIX,prognosticon2025.com"
   - "DOMAIN-SUFFIX,program-korzysci.biz"
@@ -263275,6 +263278,7 @@ payload:
   - "DOMAIN-SUFFIX,dxkmxfvkfcofmtyck.net"
   - "DOMAIN-SUFFIX,dxkmxfvkfcofmtyck.org"
   - "DOMAIN-SUFFIX,dxknbauxjbslvoaec.org"
+  - "DOMAIN-SUFFIX,dxkzsvztlvgmw.website"
   - "DOMAIN-SUFFIX,dxlrjbrpftaibtows.com"
   - "DOMAIN-SUFFIX,dxlrjbrpftaibtows.net"
   - "DOMAIN-SUFFIX,dxlsqgxyhwhieyufl.com"
@@ -282701,6 +282705,7 @@ payload:
   - "DOMAIN-SUFFIX,mobrtdyfmgtlodhfu.net"
   - "DOMAIN-SUFFIX,mobyknatvsdkllxgb.org"
   - "DOMAIN-SUFFIX,mobywatel-grzywny.com"
+  - "DOMAIN-SUFFIX,mocajjondkpyg.website"
   - "DOMAIN-SUFFIX,mocpvcaynnhotwtqp.org"
   - "DOMAIN-SUFFIX,moctvvqqqdksobdic.net"
   - "DOMAIN-SUFFIX,mocwadyjvbbqfmoxv.org"
@@ -291649,6 +291654,7 @@ payload:
   - "DOMAIN-SUFFIX,qpjxeuayavocliqbv.org"
   - "DOMAIN-SUFFIX,qpkbamdvosimqwjem.org"
   - "DOMAIN-SUFFIX,qpkeebwftbtwamlpr.org"
+  - "DOMAIN-SUFFIX,qpkmecitnvlir.website"
   - "DOMAIN-SUFFIX,qpkqrklhnelevahpg.org"
   - "DOMAIN-SUFFIX,qpkwqhjjfyejflokd.com"
   - "DOMAIN-SUFFIX,qplkoeurciwcglbtm.org"
@@ -331382,6 +331388,7 @@ payload:
   - "DOMAIN-SUFFIX,locatedufflescivets.qpon"
   - "DOMAIN-SUFFIX,locksadvancedrelease.com"
   - "DOMAIN-SUFFIX,lockvisitingdisprove.com"
+  - "DOMAIN-SUFFIX,loessalledgierveskit.cfd"
   - "DOMAIN-SUFFIX,lofhcvoanvqwxctrwcrp.com"
   - "DOMAIN-SUFFIX,logicbegangroundless.com"
   - "DOMAIN-SUFFIX,logicedexarkplatform.com"
@@ -335067,6 +335074,7 @@ payload:
   - "DOMAIN-SUFFIX,xgsqhmyvdjxfvgdcnqfx.com"
   - "DOMAIN-SUFFIX,xhnjnnioonxjfifrvvhw.com"
   - "DOMAIN-SUFFIX,xhnjnnioonxjwxpfeosm.com"
+  - "DOMAIN-SUFFIX,xj4ig2qrxvcg2p7wou6b.cfd"
   - "DOMAIN-SUFFIX,xjqprrvjjqicuiivhnty.com"
   - "DOMAIN-SUFFIX,xkmnuxnliqstbcnjxqox.com"
   - "DOMAIN-SUFFIX,xldkpblsjtcucanvhjxb.com"
