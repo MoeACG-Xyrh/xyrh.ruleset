@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-19T15:12:27.692Z
-# Size: 151973
+# Last Updated: 2026-12-19T15:41:19.869Z
+# Size: 151976
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -18,7 +18,7 @@
 #   - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 #   - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 #
-# $content-hash-v1$:nsKDwzbq70O7vRwLxE8NJjPG4GII37MVEr79o8IVulY$
+# $content-hash-v1$:xe-TxlKvJE4_dzANx1WJZJNkN9JIPsnIF3CG3aSoxlE$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,data"
@@ -10839,6 +10839,7 @@ payload:
   - "DOMAIN-SUFFIX,desekansr.com"
   - "DOMAIN-SUFFIX,desenteir.com"
   - "DOMAIN-SUFFIX,designdew.com"
+  - "DOMAIN-SUFFIX,detailmgr.com"
   - "DOMAIN-SUFFIX,detailroi.com"
   - "DOMAIN-SUFFIX,deusvardy.com"
   - "DOMAIN-SUFFIX,dev.csint.com"
@@ -22945,6 +22946,7 @@ payload:
   - "DOMAIN-SUFFIX,ap.quadient.com"
   - "DOMAIN-SUFFIX,ape.pytch.co.uk"
   - "DOMAIN-SUFFIX,apenterprise.io"
+  - "DOMAIN-SUFFIX,apeorganics.com"
   - "DOMAIN,api.adxpand.com"
   - "DOMAIN-SUFFIX,api.aigenius.hu"
   - "DOMAIN-SUFFIX,api.albenisa.de"
@@ -23375,6 +23377,7 @@ payload:
   - "DOMAIN-SUFFIX,brithungown.com"
   - "DOMAIN-SUFFIX,broadborder.com"
   - "DOMAIN-SUFFIX,browpotware.com"
+  - "DOMAIN-SUFFIX,browsecasts.com"
   - "DOMAIN-SUFFIX,browsermine.com"
   - "DOMAIN-SUFFIX,brushedpoly.com"
   - "DOMAIN-SUFFIX,brutismguid.com"
