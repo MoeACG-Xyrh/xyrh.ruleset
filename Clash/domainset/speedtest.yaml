@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-20T22:07:52.664Z
-# Size: 1932
+# Last Updated: 2026-12-22T01:11:54.187Z
+# Size: 1940
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:79ZgpvuxEB0PGGHjHpsoh_u3kkabl9GWJ3QD6Ls6UyA$
+# $content-hash-v1$:-1c2Xz9UJS0WK2G2yk3BU02jvTiJ-Wkaj2aJuRTLLxE$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -193,6 +193,7 @@ payload:
   - "DOMAIN,spd33.claro.com.br"
   - "DOMAIN,spd49.claro.com.br"
   - "DOMAIN,spd76.claro.com.br"
+  - "DOMAIN,spd79.claro.com.br"
   - "DOMAIN,speed.as198997.net"
   - "DOMAIN,speed.golddata.net"
   - "DOMAIN,speed.idnet.net.br"
@@ -354,6 +355,7 @@ payload:
   - "DOMAIN,ks-speed.kbro.com.tw"
   - "DOMAIN,librespeed.turris.cz"
   - "DOMAIN,nl.blackhost.network"
+  - "DOMAIN,nt-speed.kbro.com.tw"
   - "DOMAIN,ookla.a56.as6453.net"
   - "DOMAIN,ookla.ct8.as6453.net"
   - "DOMAIN,ookla.dt8.as6453.net"
@@ -448,6 +450,7 @@ payload:
   - "DOMAIN,speedtest2.mywnz.com"
   - "DOMAIN,speedtest21.hkbn.net"
   - "DOMAIN,speedtest25.turk.net"
+  - "DOMAIN,speedtest31.turk.net"
   - "DOMAIN,speedtest33.turk.net"
   - "DOMAIN,speedtest54.turk.net"
   - "DOMAIN,speedtest59.turk.net"
@@ -741,6 +744,7 @@ payload:
   - "DOMAIN,blar-speed-01.gpcom.com"
   - "DOMAIN,blfd-speed-01.gpcom.com"
   - "DOMAIN,bsnlooklachd.mywire.org"
+  - "DOMAIN,btestmcp.vocetelecom.vc"
   - "DOMAIN,dalspeedtest.rtatel.com"
   - "DOMAIN,dgtookla01.fibering.com"
   - "DOMAIN,gigagpon.giganet.com.tr"
@@ -1001,6 +1005,7 @@ payload:
   - "DOMAIN,stmississauga.rogers.com"
   - "DOMAIN,stmontreal.netcrawler.ca"
   - "DOMAIN,storangeville.rogers.com"
+  - "DOMAIN,stwaterloo.netcrawler.ca"
   - "DOMAIN,sydspeedtest.rackdog.com"
   - "DOMAIN,teste.linkonfibra.com.br"
   - "DOMAIN,testenew.eibroadband.com"
@@ -1243,6 +1248,7 @@ payload:
   - "DOMAIN,stdel.tatatelebusiness.com"
   - "DOMAIN,stmum.tatatelebusiness.com"
   - "DOMAIN,testdebitpublic.vialis.net"
+  - "DOMAIN,teste.suprainternet.com.br"
   - "DOMAIN,teste.tstelecomltda.com.br"
   - "DOMAIN,testvelocidadbar.orange.es"
   - "DOMAIN,testvelocidadbil.orange.es"
@@ -1256,6 +1262,7 @@ payload:
   - "DOMAIN,txg-speedtest.infinirc.com"
   - "DOMAIN,urbanonet.brsserver.com.br"
   - "DOMAIN,vanspeedtest.altimatel.com"
+  - "DOMAIN,velocimetro.smartmovel.net"
   - "DOMAIN,wipl-speedtest.wipl.online"
   - "DOMAIN,yjl-speed.twmbroadband.com"
   - "DOMAIN,ab-jlh-ookla01.air-band.net"
@@ -1813,6 +1820,7 @@ payload:
   - "DOMAIN,mum-speedtest.digianaspeednet.com"
   - "DOMAIN,mumbaispeedtest.pioneeronline.com"
   - "DOMAIN,poitiers3.d2m.c2d.liveservices.fr"
+  - "DOMAIN,reikonteste.reikoninternet.com.br"
   - "DOMAIN,speedtest-atlanta.ripplefiber.com"
   - "DOMAIN,speedtest-chicago.ripplefiber.com"
   - "DOMAIN,speedtest-geelong.optusnet.com.au"
