@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-23T23:39:15.255Z
-# Size: 2058
+# Last Updated: 2026-12-24T23:21:29.529Z
+# Size: 2062
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:cTldN8TZK42iRAA_iF4iKeFQ2zgr6N80r00Mb9I5OdM$
+# $content-hash-v1$:-tcgLIClpoYuNintUmfhORusWAY85yGnk96FRSnSiNE$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -727,6 +727,7 @@ payload:
   - "DOMAIN,speedtest.nextlayer.at"
   - "DOMAIN,speedtest.nik.fiber.nl"
   - "DOMAIN-SUFFIX,speedtest.ozarksgo.net"
+  - "DOMAIN,speedtest.paulannes.fr"
   - "DOMAIN,speedtest.pingless.com"
   - "DOMAIN,speedtest.poohslab.xyz"
   - "DOMAIN,speedtest.previder.net"
@@ -1273,6 +1274,7 @@ payload:
   - "DOMAIN,speedtest.serverpronto.com"
   - "DOMAIN,speedtest.sntc.ca.sailx.co"
   - "DOMAIN,speedtest.spectrumvoip.com"
+  - "DOMAIN,speedtest.syd.netsg.net.au"
   - "DOMAIN,speedtest.syscom.manaus.br"
   - "DOMAIN,speedtest.telecaravaca.com"
   - "DOMAIN,speedtest.undercorp.com.br"
@@ -1466,6 +1468,7 @@ payload:
   - "DOMAIN,gd-speedtest.homeplus.net.tw"
   - "DOMAIN,gh-speedtest.homeplus.net.tw"
   - "DOMAIN,hk-bgp-speedtest.nearoute.io"
+  - "DOMAIN,imrteixeira.brsserver.com.br"
   - "DOMAIN,kl-speedtest.homeplus.net.tw"
   - "DOMAIN,ks-speedtest.homeplus.net.tw"
   - "DOMAIN,kzspeedtest01.aunalytics.com"
@@ -2069,4 +2072,5 @@ payload:
   - "DOMAIN,uk-lon-tcy-mtn-speedtest-server-01.mtn.com"
   - "DOMAIN,speedtest-1.manchester.network.as212655.net"
   - "DOMAIN,speedtest-binghamton.greenlightnetworks.com"
+  - "DOMAIN,albuquerque-speedtest.sacredwindcommunications.com"
 ################## EOF ##################
