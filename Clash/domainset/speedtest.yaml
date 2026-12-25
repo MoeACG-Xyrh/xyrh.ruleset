@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-24T23:21:29.529Z
-# Size: 2062
+# Last Updated: 2026-12-25T23:18:10.828Z
+# Size: 2064
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:-tcgLIClpoYuNintUmfhORusWAY85yGnk96FRSnSiNE$
+# $content-hash-v1$:U5OS0RmBKPnJ6ROYlEtb7UrAGNb27wLsXIU2z5DFyaQ$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -1170,6 +1170,7 @@ payload:
   - "DOMAIN,speedtest2.rainbowtel.net"
   - "DOMAIN,speedtest2.valleyfiber.ca"
   - "DOMAIN,speedtest21.hotspot.koeln"
+  - "DOMAIN,speedtest3.myninestar.net"
   - "DOMAIN,speedtest3.westmancom.com"
   - "DOMAIN,speedtest4.ekowebtech.net"
   - "DOMAIN,speedtest4.fivenetwork.in"
@@ -1915,6 +1916,7 @@ payload:
   - "DOMAIN,st-kayseri-1.turksatkablo.com.tr"
   - "DOMAIN,stmississaugawireless.rogers.com"
   - "DOMAIN,storangevillewireless.rogers.com"
+  - "DOMAIN,sul-r450-speedtest.metrocomm.com"
   - "DOMAIN,testdevelocidad.aureatelecom.com"
   - "DOMAIN,toronto-oh-speedtest.brdband.com"
   - "DOMAIN,txdllsspeedtest01.mybluepeak.net"
