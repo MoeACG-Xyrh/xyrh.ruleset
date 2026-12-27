@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-26T22:38:10.759Z
-# Size: 2181
+# Last Updated: 2026-12-27T22:46:38.163Z
+# Size: 2187
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:OZC2ZHDrIUNdMktd6z-fhRzmWvqnLwWB3z4bJ4L3oN8$
+# $content-hash-v1$:xz7-uYryQt9g_RKIC4oC_1mJ6-iOJO6fTsSdpI39yLE$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -490,6 +490,7 @@ payload:
   - "DOMAIN,speedtest25.turk.net"
   - "DOMAIN,speedtest31.turk.net"
   - "DOMAIN,speedtest33.turk.net"
+  - "DOMAIN,speedtest4.lepida.it"
   - "DOMAIN,speedtest54.turk.net"
   - "DOMAIN,speedtest59.turk.net"
   - "DOMAIN,speedtest61.turk.net"
@@ -777,6 +778,7 @@ payload:
   - "DOMAIN,speedtest1.whsdk12.net"
   - "DOMAIN,speedtest2.acentek.net"
   - "DOMAIN,speedtest2.bluefur.net"
+  - "DOMAIN,speedtest2.micronet.in"
   - "DOMAIN,speedtest25.wiatel.com"
   - "DOMAIN,speedtest26.csisp.info"
   - "DOMAIN,speedtestjmu.airtel.in"
@@ -848,6 +850,7 @@ payload:
   - "DOMAIN,speed-rm.dimensione.com"
   - "DOMAIN,speed.catlabroadband.in"
   - "DOMAIN,speed.ddbroadband.co.in"
+  - "DOMAIN,speed.markham.telmax.ca"
   - "DOMAIN,speed.telcomnetwork.net"
   - "DOMAIN,speed.toronto.telmax.ca"
   - "DOMAIN,speed.ultranetrr.com.br"
@@ -1571,6 +1574,7 @@ payload:
   - "DOMAIN,speedtest.dakshbroadband.com"
   - "DOMAIN,speedtest.dal.hivelocity.net"
   - "DOMAIN,speedtest.dfw.fdcservers.net"
+  - "DOMAIN,speedtest.dme.fdcservers.net"
   - "DOMAIN,speedtest.dukekunshan.edu.cn"
   - "DOMAIN,speedtest.eu-fr.kamatera.com"
   - "DOMAIN,speedtest.eu-md.kamatera.com"
@@ -1582,6 +1586,7 @@ payload:
   - "DOMAIN,speedtest.giganetesmejor.com"
   - "DOMAIN-SUFFIX,speedtest.gslnetworks.com.au"
   - "DOMAIN,speedtest.hk.chinamobile.com"
+  - "DOMAIN,speedtest.hkg.fdcservers.net"
   - "DOMAIN,speedtest.hnd.fdcservers.net"
   - "DOMAIN,speedtest.hytekcomputers.com"
   - "DOMAIN,speedtest.iad.fdcservers.net"
@@ -1592,6 +1597,7 @@ payload:
   - "DOMAIN,speedtest.la2.gigabitnow.com"
   - "DOMAIN,speedtest.lax.hivelocity.net"
   - "DOMAIN,speedtest.ld7.fdcservers.net"
+  - "DOMAIN,speedtest.mad.fdcservers.net"
   - "DOMAIN,speedtest.mia.fdcservers.net"
   - "DOMAIN,speedtest.newberlinfiber.net"
   - "DOMAIN,speedtest.novateldigital.com"
