@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-27T22:46:38.163Z
-# Size: 2187
+# Last Updated: 2026-12-29T02:09:38.075Z
+# Size: 2190
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:xz7-uYryQt9g_RKIC4oC_1mJ6-iOJO6fTsSdpI39yLE$
+# $content-hash-v1$:LIRHt8EEkci8mJChq5NbT5O2HuOU3kdQZJnIjaBZGKk$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -91,6 +91,7 @@ payload:
   - "DOMAIN,ookla.apuacom.it"
   - "DOMAIN,ookla.dns-net.de"
   - "DOMAIN,ookla.onivia.net"
+  - "DOMAIN,sp1.vmofiber.com"
   - "DOMAIN,speed.fiber23.it"
   - "DOMAIN-SUFFIX,speed.misaka.one"
   - "DOMAIN,speed.open.ad.jp"
@@ -113,6 +114,7 @@ payload:
   - "DOMAIN,st20.netspeed.tr"
   - "DOMAIN,st3.rocketway.it"
   - "DOMAIN,7starinternet.com"
+  - "DOMAIN,dus-rtr1.guwin.us"
   - "DOMAIN,iperf.gakijken.nl"
   - "DOMAIN,kami.smartone.com"
   - "DOMAIN,lon-rtr1.guwin.us"
@@ -283,6 +285,7 @@ payload:
   - "DOMAIN,sg.st.spacecore.pro"
   - "DOMAIN,sp01.rbfibra.net.br"
   - "DOMAIN,sp1.denbroadband.in"
+  - "DOMAIN,sp1.snsinternet.com"
   - "DOMAIN,sp2.clouddesktop.in"
   - "DOMAIN,speed.ambalanet.com"
   - "DOMAIN,speed.datahouse.net"
