@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-29T02:09:38.075Z
-# Size: 2190
+# Last Updated: 2026-12-30T00:05:47.093Z
+# Size: 2195
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:LIRHt8EEkci8mJChq5NbT5O2HuOU3kdQZJnIjaBZGKk$
+# $content-hash-v1$:iGm2gfFBpGh1Ag3XPOguHV9XIdwjLP7YarwS7z-z5-U$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -62,6 +62,7 @@ payload:
   - "DOMAIN,st1.ligtel.com"
   - "DOMAIN,str.seyfert.in"
   - "DOMAIN,test.intred.it"
+  - "DOMAIN,ak.dropmail.icu"
   - "DOMAIN,de.riospeed.com"
   - "DOMAIN,ld1.vayutel.net"
   - "DOMAIN,ns2.peer.net.in"
@@ -115,6 +116,7 @@ payload:
   - "DOMAIN,st3.rocketway.it"
   - "DOMAIN,7starinternet.com"
   - "DOMAIN,dus-rtr1.guwin.us"
+  - "DOMAIN,iad-rtr1.guwin.us"
   - "DOMAIN,iperf.gakijken.nl"
   - "DOMAIN,kami.smartone.com"
   - "DOMAIN,lon-rtr1.guwin.us"
@@ -209,6 +211,7 @@ payload:
   - "DOMAIN,spd49.claro.com.br"
   - "DOMAIN,spd76.claro.com.br"
   - "DOMAIN,spd79.claro.com.br"
+  - "DOMAIN,spdt.lanxus.com.br"
   - "DOMAIN,speed.as198997.net"
   - "DOMAIN,speed.golddata.net"
   - "DOMAIN,speed.idnet.net.br"
@@ -1630,6 +1633,7 @@ payload:
   - "DOMAIN,speedtest1.nyc1.nitelusa.net"
   - "DOMAIN,speedtest1.sistectelecom.net"
   - "DOMAIN,speedtest10g.atl.as13760.net"
+  - "DOMAIN,speedtest10g.bhm.as13760.net"
   - "DOMAIN,speedtest2.par2.as216190.net"
   - "DOMAIN,speedtest2.phx.1gservers.com"
   - "DOMAIN,speedtestalbq.vexusfiber.com"
@@ -2158,6 +2162,7 @@ payload:
   - "DOMAIN,speedtest1.ric1.va.hostedbackbone.net"
   - "DOMAIN,speedtestbirpara.meghbelabroadband.in"
   - "DOMAIN,los-angeles-speedtest.reliablesite.net"
+  - "DOMAIN,speednet-jutaitelecom.brsserver.com.br"
   - "DOMAIN,speedtest-tesa.coelhotecnologia.com.br"
   - "DOMAIN,speedtest.mirror.digitalpacific.com.au"
   - "DOMAIN,speedtest.thn.lon.network.as201838.net"
