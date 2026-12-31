@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-31T00:20:44.136Z
-# Size: 2197
+# Last Updated: 2026-12-31T23:59:00.958Z
+# Size: 2202
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:be8Yijn7i-fBRFMqIy__bbmvtt7bbu1094PMFEo8PQc$
+# $content-hash-v1$:RcZ4bSpAViQSaap-PD_w1inaKO3uJHRIfSBcIt5zn3M$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -281,6 +281,7 @@ payload:
   - "DOMAIN,ookla-mi01.nexim.it"
   - "DOMAIN,ookla-mil.seeweb.it"
   - "DOMAIN-SUFFIX,ookla.ham1.x-ion.de"
+  - "DOMAIN,ookla.kalafunga.net"
   - "DOMAIN,ookla.mu.as6453.net"
   - "DOMAIN,ookla01.citynet.net"
   - "DOMAIN,ooklaserver.aryk.fr"
@@ -957,6 +958,7 @@ payload:
   - "DOMAIN,speedtestam.vtal.net.br"
   - "DOMAIN,speedtestguw1.airtel.in"
   - "DOMAIN,speedtestloj.fibergy.es"
+  - "DOMAIN,speedtestmrd1.airtel.in"
   - "DOMAIN,speedtestmrt1.airtel.in"
   - "DOMAIN,speedtestmum.actcorp.in"
   - "DOMAIN,speedtestnet.relaix.net"
@@ -1148,6 +1150,7 @@ payload:
   - "DOMAIN,speedtest-london.start.ca"
   - "DOMAIN,speedtest-net.hyprnode.de"
   - "DOMAIN,speedtest-satt.pr-link.at"
+  - "DOMAIN,speedtest-tf.masmovil.com"
   - "DOMAIN,speedtest.603.sbaedge.net"
   - "DOMAIN,speedtest.ama-networx.net"
   - "DOMAIN,speedtest.ams.t-mobile.nl"
@@ -1645,6 +1648,7 @@ payload:
   - "DOMAIN,speedtestmadrid2.vodafone.es"
   - "DOMAIN,speedtestmia.gethotwired.com"
   - "DOMAIN,speedtestmm01.interplanet.it"
+  - "DOMAIN,speedtestserver.nntitalia.it"
   - "DOMAIN,speedtestsirsa.tripleplay.in"
   - "DOMAIN,speedtestvr01.interplanet.it"
   - "DOMAIN,spetstmns01.timbrasil.com.br"
@@ -1836,6 +1840,7 @@ payload:
   - "DOMAIN,speedtest.bigventuresmedia.com"
   - "DOMAIN-SUFFIX,speedtest.bluespanwireless.com"
   - "DOMAIN,speedtest.bri01.launtel.net.au"
+  - "DOMAIN,speedtest.clickinformatica.net"
   - "DOMAIN,speedtest.colera.jctecnics.net"
   - "DOMAIN,speedtest.fiberlinknetwork.net"
   - "DOMAIN,speedtest.giganetbroadband.net"
