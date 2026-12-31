@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-12-30T00:05:47.093Z
-# Size: 2195
+# Last Updated: 2026-12-31T00:20:44.136Z
+# Size: 2197
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:iGm2gfFBpGh1Ag3XPOguHV9XIdwjLP7YarwS7z-z5-U$
+# $content-hash-v1$:be8Yijn7i-fBRFMqIy__bbmvtt7bbu1094PMFEo8PQc$
 #########################################
 payload:
   - "DOMAIN-SUFFIX,fast.com"
@@ -1328,6 +1328,7 @@ payload:
   - "DOMAIN,speedtest.nl.novoserve.com"
   - "DOMAIN,speedtest.octelinfonet.com"
   - "DOMAIN,speedtest.osnbroadband.com"
+  - "DOMAIN,speedtest.routinger.com.br"
   - "DOMAIN,speedtest.serverpronto.com"
   - "DOMAIN,speedtest.sntc.ca.sailx.co"
   - "DOMAIN,speedtest.spectrumvoip.com"
@@ -2205,5 +2206,6 @@ payload:
   - "DOMAIN,uk-lon-tcy-mtn-speedtest-server-01.mtn.com"
   - "DOMAIN,speedtest-1.manchester.network.as212655.net"
   - "DOMAIN,speedtest-binghamton.greenlightnetworks.com"
+  - "DOMAIN,speedtest.xn--netcastrotelecomunicao-x4b9g.com.br"
   - "DOMAIN,albuquerque-speedtest.sacredwindcommunications.com"
 ################## EOF ##################
